@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.0
+
+- Bump anki-sync-mcp to 0.4.0 ([release notes](https://github.com/ledhed2222/anki-sync-mcp/releases/tag/v0.4.0)).
+- New one-call tools for the anki-notes plugin: `anki_notes_create_and_queue`, `anki_decks_setup`, `anki_stage_apply`, `anki_notes_summary` and `anki_notes_retire`.
+- Writes skip their pre-write sync when the server synced in the last minute.
+- The server now runs on Python 3.14 and Debian trixie, with Anki 26.9.4.
+
 ## 0.10.0
 
 - **Breaking:** bump anki-sync-mcp to 0.3.0. Every install is multi-user, and clients sign in with a user id and password. Your reverse proxy must also forward `/setup`.

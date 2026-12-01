@@ -1,4 +1,4 @@
-FROM ghcr.io/ledhed2222/anki-sync-mcp:0.3.0
+FROM ghcr.io/ledhed2222/anki-sync-mcp:0.4.0
 
 USER root
 COPY run.py admin.py /
