@@ -1,5 +1,5 @@
 name: Anki MCP
-version: "0.11.0"
+version: "0.12.0"
 slug: anki_mcp
 description: Headless Anki server that gives each invited user their own AnkiWeb-synced collection for MCP clients such as claude.ai.
 url: https://github.com/ledhed2222/ha-addons/tree/master/anki_mcp
@@ -19,7 +19,6 @@ ports_description:
   8000/tcp: MCP server (plain HTTP; serve it through an HTTPS reverse proxy)
 options:
   public_url: ""
-  scopes: read,write,admin
   allow_schema_changes: true
   allow_full_sync: true
   max_open_collections: 20
@@ -28,7 +27,6 @@ options:
   log_level: info
 schema:
   public_url: url
-  scopes: match(^(read|write|admin|destructive)(,(read|write|admin|destructive))*$)
   allow_schema_changes: bool
   allow_full_sync: bool
   max_open_collections: int(1,10000)

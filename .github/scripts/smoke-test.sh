@@ -13,7 +13,7 @@ sudo chown -R root:root "$data"
 in_image 'from anki.collection import Collection; c = Collection("/data/collection.anki2"); c.decks.id("Before upgrade"); c.close()'
 password_hash=$(in_image 'from anki_mcp.oauth import hash_password; print(hash_password("ci-password-123"))')
 cat <<JSON | sudo tee "$data/options.json" >/dev/null
-{"public_url": "http://localhost:8000", "scopes": "read,write", "allow_schema_changes": true,
+{"public_url": "http://localhost:8000", "allow_schema_changes": true,
  "allow_full_sync": true, "max_open_collections": 5, "smtp_port": 587, "smtp_security": "starttls",
  "log_level": "debug", "https_proxy": "http://proxy.invalid:3128", "no_proxy": "ankiweb.net",
  "password_hash": "$password_hash", "sync_username": "ci@example.com", "sync_password": "ci-sync-secret"}

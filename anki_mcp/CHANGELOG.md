@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.0
+
+- **Breaking:** bump to anki-notes-mcp-server 0.5.0, the renamed anki-sync-mcp ([release notes](https://github.com/ledhed2222/anki-notes-mcp-server/releases/tag/v0.5.0)). The server now carries only the tools the anki-notes Claude plugin uses; 43 others are gone, including the delete, card, deck options, preset, FSRS, review history and stats tools.
+- The **Scopes** option is removed. Existing tokens and clients keep working.
+
 ## 0.11.0
 
 - Bump anki-sync-mcp to 0.4.0 ([release notes](https://github.com/ledhed2222/anki-sync-mcp/releases/tag/v0.4.0)).

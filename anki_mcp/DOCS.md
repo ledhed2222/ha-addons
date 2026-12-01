@@ -1,14 +1,13 @@
 # Anki MCP
 
-Runs [anki-sync-mcp](https://github.com/ledhed2222/anki-sync-mcp) as a headless Anki server for MCP clients such as claude.ai custom connectors. Each person you invite gets their own collection, synced with their own AnkiWeb account, which stays the source of truth. Clients sign in over OAuth with that person's user id and password.
+Runs [anki-notes-mcp-server](https://github.com/ledhed2222/anki-notes-mcp-server), a headless Anki server for the [anki-notes](https://github.com/ledhed2222/claude-plugins/tree/main/plugins/anki-notes) Claude plugin, reached as a claude.ai custom connector. Each person you invite gets their own collection, synced with their own AnkiWeb account, which stays the source of truth. Clients sign in over OAuth with that person's user id and password.
 
 ## Setup
 
 1. **Public URL**: the HTTPS address your reverse proxy serves this add-on at, for example `https://anki.example.com`. Proxy it to port 8000 on this host. The proxy must pass the original `Host` header through and forward `/mcp`, `/oauth/login`, `/authorize`, `/token`, `/register`, `/revoke`, `/setup` and `/.well-known/`.
 2. **Mail server** (optional): to email setup links, fill in **Mail server**, **Sender address** and, if your server needs them, the port, security, username and password. Without one, the users panel shows each link for you to send yourself.
-3. **Scopes**: the default, `read,write,admin`, is what the [anki-notes](https://github.com/ledhed2222/claude-plugins/tree/main/plugins/anki-notes) Claude plugin needs: `admin` lets it create and restyle note types. Drop `admin` to keep clients to notes, cards and decks. `destructive` exposes tools that delete data.
-4. **Allow note type changes** (on by default) lets clients with `admin` create note types and change their CSS, template text and names. **Allow full syncs** (on by default) also lets them add, remove or reorder fields and templates; each such change forces a full sync, so sync your other devices first.
-5. Start the add-on and open **Anki MCP** in the Home Assistant sidebar. Invite yourself first, then anyone else.
+3. **Allow note type changes** (on by default) lets clients create note types and change their CSS, template text and names. **Allow full syncs** (on by default) also lets them add, remove or reorder fields and templates; each such change forces a full sync, so sync your other devices first.
+4. Start the add-on and open **Anki MCP** in the Home Assistant sidebar. Invite yourself first, then anyone else.
 
 Test with a throwaway AnkiWeb account before pointing it at your real one.
 
