@@ -1,5 +1,5 @@
 name: Anki MCP
-version: "0.10.0"
+version: "0.11.0"
 slug: anki_mcp
 description: Headless Anki server that gives each invited user their own AnkiWeb-synced collection for MCP clients such as claude.ai.
 url: https://github.com/ledhed2222/ha-addons/tree/master/anki_mcp
