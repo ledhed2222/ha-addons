@@ -1,4 +1,4 @@
-"""Home Assistant add-on entrypoint: map add-on options onto anki-sync-mcp settings and start it.
+"""Home Assistant add-on entrypoint: map add-on options onto anki-notes-mcp-server settings and start it.
 
 Runs as root only long enough to move a pre-0.10 install into the multi-user layout and give the
 server's user ownership of /data and /config, then drops to that user and runs the MCP server,
@@ -36,7 +36,6 @@ def _environment(options: dict) -> dict[str, str]:
     host = urlsplit(options["public_url"]).netloc
     env = {
         "MCP_PUBLIC_URL": options["public_url"],
-        "MCP_SCOPES": options["scopes"],
         "ANKI_ALLOW_SCHEMA_CHANGES": str(bool(options.get("allow_schema_changes", True))).lower(),
         "ANKI_ALLOW_FULL_SYNC": str(bool(options.get("allow_full_sync", True))).lower(),
         "ANKI_MAX_OPEN_COLLECTIONS": str(options.get("max_open_collections", 20)),
