@@ -1,4 +1,4 @@
-FROM ghcr.io/ledhed2222/anki-notes-mcp-server:0.5.0
+FROM ghcr.io/ledhed2222/anki-notes-mcp-server:0.5.1
 
 USER root
 COPY run.py admin.py /
