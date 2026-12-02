@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.1
+
+- Bump anki-notes-mcp-server to 0.5.1 ([release notes](https://github.com/ledhed2222/anki-notes-mcp-server/releases/tag/v0.5.1)). Saving a deck description now turns on Anki's "Interpret as Markdown", so anki-notes charters render in Anki desktop.
+
 ## 0.12.0
 
 - **Breaking:** bump to anki-notes-mcp-server 0.5.0, the renamed anki-sync-mcp ([release notes](https://github.com/ledhed2222/anki-notes-mcp-server/releases/tag/v0.5.0)). The server now carries only the tools the anki-notes Claude plugin uses; 43 others are gone, including the delete, card, deck options, preset, FSRS, review history and stats tools.
