@@ -24,7 +24,7 @@ jobs:
       - uses: frenck/action-addon-linter@v2.21.3
         with:
           path: ./anki_mcp
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Add-on version goes up when the add-on changes
         if: github.event_name == 'pull_request'
         run: .github/scripts/version-check.sh
